@@ -1,0 +1,33 @@
+{
+    "name": "event-loader/event-loader",
+    "description": "Distributed event loading system with parallel execution support",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "psr/log": "^3.0",
+        "symfony/lock": "^6.0|^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "mockery/mockery": "^1.6",
+        "friendsofphp/php-cs-fixer": "^3.0",
+        "phpstan/phpstan": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "EventLoader\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "EventLoader\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "cs-fix": "php-cs-fixer fix",
+        "cs-check": "php-cs-fixer fix --dry-run --diff",
+        "phpstan": "phpstan analyse"
+    }
+}
